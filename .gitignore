@@ -1,0 +1,11 @@
+# Ignore personal data
+user_profile.md
+.env
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.DS_Store
+
