@@ -1,5 +1,6 @@
 # Ignore personal data
 user_profile.md
+/user_profile.md
 .env
 .streamlit/secrets.toml
 
